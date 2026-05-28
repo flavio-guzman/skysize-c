@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_kardex_line_list" model="ir.ui.view">
+        <field name="name">kardex.line.list</field>
+        <field name="model">kardex.line</field>
+        <field name="arch" type="xml">
+            <tree string="Lineas de Kardex" create="false" edit="false" delete="false">
+                <field name="fecha"/>
+                <field name="ubicacion_nombre"/>
+                <field name="documento"/>
+                <field name="contacto"/>
+                <field name="tipo"/>
+                <field name="uom" optional="hide"/>
+                <field name="lotes" optional="hide"/>
+                <field name="entradas" sum="Total Entradas"/>
+                <field name="salidas" sum="Total Salidas"/>
+                <field name="final_qty" sum="Saldo Neto"/>
+                <field name="costo" optional="hide"/>
+                <field name="total" optional="hide"/>
+            </tree>
+        </field>
+    </record>
+</odoo>
+
+
+
+
+
+
+
+
+
